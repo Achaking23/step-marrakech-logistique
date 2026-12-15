@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+osrm_cache.json
+results.json
+.venv/

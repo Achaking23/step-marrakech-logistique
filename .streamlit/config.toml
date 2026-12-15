@@ -1,0 +1,6 @@
+[theme]
+base = "light"
+primaryColor = "#123254"
+
+[browser]
+gatherUsageStats = false
