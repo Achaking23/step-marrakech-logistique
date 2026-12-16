@@ -3,3 +3,13 @@ __pycache__/
 osrm_cache.json
 results.json
 .venv/
+venv/
+env/
+
+# Secrets : ne jamais publier
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
