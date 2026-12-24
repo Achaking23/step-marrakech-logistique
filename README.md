@@ -2,6 +2,11 @@
 
 Application du projet étudiant (EMSI Marrakech) : livrer les eaux usées traitées de la station d'épuration (STEP) à des industriels, par camions-citernes.
 
+Deux volets dans la même application :
+
+- **Supply chain** : tournées, horaires, réservoir et coûts.
+- **Développement durable** (`/developpement-durable`) : eau préservée, CO₂ émis et évité, sept cas comparés.
+
 Changez la demande, le nombre de camions ou le prix du gazole. L'application recalcule les tournées, les horaires, le réservoir et les coûts.
 
 ## Lancer sur son ordinateur
@@ -20,10 +25,14 @@ Changez la demande, le nombre de camions ou le prix du gazole. L'application rec
 
 | Fichier | Rôle |
 |---|---|
-| `streamlit_app.py` | Interface |
+| `streamlit_app.py` | Point d'entrée et menu |
+| `supply_chain.py` | Interface du volet supply chain |
+| `developpement_durable.py` | Interface du volet développement durable |
+| `impact.py` | Calculs d'eau, de CO₂ et de coût du volet développement durable |
+| `ui.py` | Affichage commun |
 | `core.py` | Calculs : distances OSRM, optimisation OR-Tools, horaires, réservoir, coûts |
 | `osrm_report.json` | Distances du rapport, utilisées si OSRM ne répond pas |
-| `test_core.py` | Tests (`pip install pytest`, puis `pytest`) |
+| `test_core.py`, `test_impact.py` | Tests (`pip install pytest`, puis `pytest`) |
 | `export_results.py` | Exporte tous les résultats dans `results.json` |
 
 ## À savoir
